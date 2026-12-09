@@ -1,0 +1,28 @@
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Roboto, sans-serif;
+}
+
+body {
+    font-size: large;
+    text-align: justify;
+    max-width: 40em;
+    margin: 0 auto;
+    padding: 2em;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+footer {
+    margin-top: 6em;
+    font-size: small;
+}
